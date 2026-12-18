@@ -123,3 +123,14 @@ Every line is `[Name (tags)](url) - short note`. Tags: **open** = open source, *
 1. [Perl (open)](https://www.perl.org/) - Text processing and scripting.
 1. [SWI-Prolog (open)](https://www.swi-prolog.org/) - Prolog with a large library and good tooling.
 1. [GNU Prolog (open)](https://www.gnu.org/software/gprolog) - Compiler to native code.
+
+# AI that writes programs
+1. [Claude Code (paid)](https://claude.com/product/claude-code) - Anthropic. Coding agent for the terminal and IDE; reads, edits and runs a whole project.
+1. [OpenAI Codex (freemium)](https://openai.com/codex/) - Coding agent that works on repositories in the cloud or locally.
+1. [GitHub Copilot (freemium)](https://github.com/features/copilot) - Completion and agent mode inside the editor; free for students and open-source maintainers.
+1. [Cursor (freemium)](https://cursor.com/) - AI-first code editor.
+1. [Google AI Studio (freemium)](https://aistudio.google.com/) - Prototype apps with Gemini and export the code.
+1. [Replit (freemium)](https://replit.com/) - Describe an app and get it built and hosted.
+1. [Lovable (freemium)](https://lovable.dev/) - Web apps from a prompt.
+1. [v0 (freemium)](https://v0.app/) - Vercel. Interfaces from a prompt.
+1. [Bolt (freemium)](https://bolt.new/) - Full-stack apps in the browser from a prompt.
