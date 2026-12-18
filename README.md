@@ -182,3 +182,14 @@ Every line is `[Name (tags)](url) - short note`. Tags: **open** = open source, *
 1. [Signavio (paid)](https://www.signavio.com/) - SAP. Enterprise process modelling.
 1. [Trisotech (paid)](https://www.trisotech.com/) - Enterprise modelling suite.
 1. [BPMN specification (free)](https://www.bpmn.org/) - Notation reference.
+
+# Games & catalogues
+1. [BoardGameGeek (free)](https://boardgamegeek.com/) - Board game catalogue with ratings, forums and an XML API.
+1. [RPGGeek (free)](https://rpggeek.com/) - BGG's catalogue of tabletop role-playing games.
+1. [VideoGameGeek (free)](https://videogamegeek.com/) - BGG's catalogue of video games.
+1. [Ludopedia (BR, free)](https://ludopedia.com.br/) - Brazilian board game catalogue and community.
+1. [Luding (free)](https://luding.org/) - Academic-oriented game database.
+1. [MobyGames (freemium)](https://www.mobygames.com/) - Video games with credits and release data.
+1. [IGDB (free)](https://www.igdb.com/) - Video game database with a free API.
+1. [Wikidata (open)](https://www.wikidata.org/wiki/Wikidata:Main_Page) - Structured open data, including games.
+1. [DiGRA Digital Library (free)](https://digra.org/) - Game studies literature.
