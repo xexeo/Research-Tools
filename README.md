@@ -193,3 +193,23 @@ Every line is `[Name (tags)](url) - short note`. Tags: **open** = open source, *
 1. [IGDB (free)](https://www.igdb.com/) - Video game database with a free API.
 1. [Wikidata (open)](https://www.wikidata.org/wiki/Wikidata:Main_Page) - Structured open data, including games.
 1. [DiGRA Digital Library (free)](https://digra.org/) - Game studies literature.
+
+# Open software catalogues
+1. [GitHub Explore (free)](https://github.com/explore) - Trending and topic-based discovery of open source projects.
+1. [GitLab Explore (free)](https://gitlab.com/explore) - Public projects on GitLab.
+1. [Software Heritage (open)](https://www.softwareheritage.org/) - Universal archive of source code, with permanent identifiers.
+1. [Research Software Directory (open)](https://research-software-directory.org/) - Catalogue of research software with citation data.
+1. [Zenodo (open)](https://zenodo.org/) - Archive software and data with a DOI, from CERN.
+1. [AlternativeTo (free)](https://alternativeto.net/) - Find open or cheaper alternatives to any program.
+1. [Open Source Alternative To (open)](https://opensourcealternative.to/) - Open source replacements for commercial software.
+1. [SourceForge (free)](https://sourceforge.net/) - Long-running host and directory of open software.
+1. [Open Hub (free)](https://openhub.net/) - Code metrics and activity for open source projects.
+1. [Awesome lists (open)](https://github.com/sindresorhus/awesome) - Curated lists on almost every topic.
+1. [PyPI (open)](https://pypi.org/) - Python packages.
+1. [CRAN (open)](https://cran.r-project.org/) - R packages.
+1. [CTAN (open)](https://www.ctan.org/) - TeX and LaTeX packages.
+1. [conda-forge (open)](https://conda-forge.org/) - Community channel for Conda packages.
+1. [Flathub (open)](https://flathub.org/) - Linux apps.
+1. [F-Droid (open)](https://f-droid.org/) - Open source Android apps.
+1. [Chocolatey (freemium)](https://chocolatey.org/) - Windows package manager and catalogue.
+1. [Open Source Initiative licences (free)](https://opensource.org/licenses) - What each open source licence allows.
