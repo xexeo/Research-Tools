@@ -83,3 +83,19 @@ Every line is `[Name (tags)](url) - short note`. Tags: **open** = open source, *
 1. [Marp (open)](https://marp.app/) - Slides from Markdown.
 1. [reveal.js (open)](https://revealjs.com/) - HTML presentations.
 1. [Beamer (open)](https://www.ctan.org/pkg/beamer) - LaTeX slide class.
+
+# LLM models & hubs
+1. [Hugging Face (open, freemium)](https://huggingface.co/models) - The main hub for open models, datasets and demos.
+1. [Open PT LLM Leaderboard (BR, open)](https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard) - Ranks open models on Portuguese tasks.
+1. [Qwen (open)](https://huggingface.co/Qwen) - Alibaba open-weights family on Hugging Face.
+1. [Mistral AI (open)](https://huggingface.co/mistralai) - Open-weights models from Europe.
+1. [Meta Llama (open)](https://huggingface.co/meta-llama) - Llama family, under Meta's community licence.
+1. [Google Gemma (open)](https://huggingface.co/google) - Open-weights Gemma models.
+1. [Kaggle Models (free)](https://www.kaggle.com/models) - Models you can run in free notebooks.
+1. [Ollama (open)](https://ollama.com/) - Run open models locally with one command.
+1. [LM Studio (free)](https://lmstudio.ai/) - Desktop app to download and chat with local models.
+1. [llama.cpp (open)](https://github.com/ggml-org/llama.cpp) - Fast local inference engine behind many of these tools.
+1. [OpenRouter (freemium)](https://openrouter.ai/) - One API for hundreds of hosted models.
+1. [LMArena (free)](https://arena.ai/) - Human-preference rankings and side-by-side comparison.
+1. [Artificial Analysis (free)](https://artificialanalysis.ai/) - Independent comparison of quality, speed and price.
+1. [Epoch AI models (free)](https://epoch.ai/data/ai-models) - Dataset of models with training compute and dates.
