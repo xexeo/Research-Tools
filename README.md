@@ -60,11 +60,17 @@ Every line is `[Name (tags)](url) - short note`. Tags: **open** = open source, *
 1. [AntConc (free)](https://www.laurenceanthony.net/software/antconc/) - Corpus concordancer.
 
 # Writing
-1. [Paperpal](https://www.paperpal.com/)
-1. [QuillBot](https://www.quillbot.com/)
-1. [einblick](https://www.einblick.ai/)
-1. [Grammarly](https://www.grammarly.com/)
-1. [Writefull](https://www.writefull.com/)
+1. [Overleaf (freemium)](https://www.overleaf.com/) - Collaborative LaTeX in the browser.
+1. [Overleaf Community Edition (open)](https://github.com/overleaf/overleaf) - Self-hosted Overleaf.
+1. [Typst (freemium)](https://typst.app/) - Modern typesetting language with a web editor; not LaTeX.
+1. [CoCalc (freemium)](https://cocalc.ai/) - Online LaTeX with real-time co-editing, plus notebooks.
+1. [Papeeria (freemium)](https://www.papeeria.com/) - Online LaTeX with Git integration.
+1. [TeXPage (freemium)](https://www.texpage.com/) - Online LaTeX with comments and track changes.
+1. [Paperpal (freemium)](https://paperpal.com/) - Academic language editing.
+1. [Writefull (freemium)](https://www.writefull.com/) - Language feedback tuned for academic text.
+1. [Grammarly (freemium)](https://www.grammarly.com/) - General grammar and style.
+1. [QuillBot (freemium)](https://quillbot.com/) - Paraphrasing and grammar.
+1. [LanguageTool (open, freemium)](https://languagetool.org/) - Open-source grammar checker with many languages, including Portuguese.
 
 # Similarity
 
