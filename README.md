@@ -99,3 +99,15 @@ Every line is `[Name (tags)](url) - short note`. Tags: **open** = open source, *
 1. [LMArena (free)](https://arena.ai/) - Human-preference rankings and side-by-side comparison.
 1. [Artificial Analysis (free)](https://artificialanalysis.ai/) - Independent comparison of quality, speed and price.
 1. [Epoch AI models (free)](https://epoch.ai/data/ai-models) - Dataset of models with training compute and dates.
+
+# Mathematics & scientific computing
+1. [Mathematica (paid)](https://www.wolfram.com/mathematica/) - Wolfram. Symbolic and numeric computing.
+1. [MATLAB (paid)](https://www.mathworks.com/products/matlab.html) - MathWorks. Numerical computing; many toolboxes.
+1. [Maple (paid)](https://www.maplesoft.com/) - Symbolic mathematics.
+1. [GNU Octave (open)](https://octave.org/) - Largely MATLAB-compatible.
+1. [Scilab (open)](https://www.scilab.org/) - Numerical computation with Xcos block diagrams.
+1. [SageMath (open)](https://www.sagemath.org/) - Open alternative to Mathematica, Maple and MATLAB, on top of Python.
+1. [Maxima (open)](https://maxima.sourceforge.io/) - Computer algebra system.
+1. [SymPy (open)](https://www.sympy.org/) - Symbolic mathematics library for Python.
+1. [GeoGebra (free)](https://www.geogebra.org/) - Geometry, algebra and calculus.
+1. [Desmos (free)](https://www.desmos.com/) - Graphing calculator.
