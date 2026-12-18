@@ -213,3 +213,20 @@ Every line is `[Name (tags)](url) - short note`. Tags: **open** = open source, *
 1. [F-Droid (open)](https://f-droid.org/) - Open source Android apps.
 1. [Chocolatey (freemium)](https://chocolatey.org/) - Windows package manager and catalogue.
 1. [Open Source Initiative licences (free)](https://opensource.org/licenses) - What each open source licence allows.
+
+# Recording & editing (video, audio, images)
+1. [OBS Studio (open)](https://obsproject.com/) - Screen and webcam recording and live streaming; the standard for lecture capture.
+1. [DaVinci Resolve (freemium)](https://www.blackmagicdesign.com/products/davinciresolve) - Professional video editing, colour and audio; capable free version.
+1. [Kdenlive (open)](https://kdenlive.org/) - Multi-track video editor.
+1. [Shotcut (open)](https://shotcut.org/) - Cross-platform video editor.
+1. [OpenShot (open)](https://www.openshot.org/) - Simple video editor.
+1. [Audacity (open)](https://www.audacityteam.org/) - Audio recording and editing.
+1. [FFmpeg (open)](https://ffmpeg.org/) - Command-line conversion, trimming and compression of any media.
+1. [HandBrake (open)](https://handbrake.fr/) - Video transcoder to shrink large recordings.
+1. [Camtasia (paid)](https://www.techsmith.com/camtasia/) - Screen recording and editing for tutorials.
+1. [Loom (freemium)](https://www.loom.com/) - Quick screen and camera messages shared by link.
+1. [Descript (freemium)](https://www.descript.com/) - Edit audio and video by editing the transcript.
+1. [IrfanView (free)](https://www.irfanview.com/) - Fast image viewer, batch converter and resizer for Windows; free for non-commercial use, closed source.
+1. [GIMP (open)](https://www.gimp.org/) - Raster image editing.
+1. [Inkscape (open)](https://inkscape.org/) - Vector graphics editor; good for figures and logos.
+1. [ImageMagick (open)](https://imagemagick.org/) - Command-line image conversion, resizing and trimming.
