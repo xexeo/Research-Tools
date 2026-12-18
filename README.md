@@ -76,4 +76,10 @@ Every line is `[Name (tags)](url) - short note`. Tags: **open** = open source, *
 1. [Turnitin (paid)](https://www.turnitin.com/) - Institutional plagiarism checking.
 
 # Presentation
-1. [MagicSlides](https://www.magicslides.com/)
+1. [NotebookLM (freemium)](https://notebook.google.com/) - Google. Grounded Q&A over your own sources; creates audio overviews and slide decks. Check the claims against the sources.
+1. [Gamma (freemium)](https://gamma.app/) - AI-generated decks with design control.
+1. [MagicSlides (freemium)](https://www.magicslides.com/) - Slides from a topic or document.
+1. [Quarto (open)](https://quarto.org/docs/presentations/) - Reproducible slides with code and figures.
+1. [Marp (open)](https://marp.app/) - Slides from Markdown.
+1. [reveal.js (open)](https://revealjs.com/) - HTML presentations.
+1. [Beamer (open)](https://www.ctan.org/pkg/beamer) - LaTeX slide class.
