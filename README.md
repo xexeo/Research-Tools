@@ -146,3 +146,16 @@ Every line is `[Name (tags)](url) - short note`. Tags: **open** = open source, *
 1. [SageMathCell (open, free)](https://sagecell.sagemath.org/) - Run Sage, Python and R snippets without installing.
 1. [OnlineGDB (free)](https://www.onlinegdb.com/) - Compile and run many languages in the browser.
 1. [Try It Online (open)](https://tio.run/) - Run code in hundreds of languages, including Perl and Prolog.
+
+# GPUs & cloud compute
+1. [Google Colab GPUs (freemium)](https://colab.research.google.com/) - Free T4 sessions with limits; paid tiers add faster GPUs.
+1. [Kaggle GPUs (free)](https://www.kaggle.com/code) - Free weekly GPU hours.
+1. [Lightning AI (freemium)](https://lightning.ai/) - Studios with monthly free credits and pay-as-you-go GPUs.
+1. [Hugging Face Spaces (freemium)](https://huggingface.co/spaces) - Host demos; ZeroGPU and paid GPU hardware available.
+1. [Google TPU Research Cloud (free)](https://sites.research.google/trc/about/) - Free TPU access for approved academic research.
+1. [Modal (freemium)](https://modal.com/) - Serverless GPUs with a monthly free credit.
+1. [RunPod (paid)](https://www.runpod.io/) - Rent GPUs by the hour.
+1. [Vast.ai (paid)](https://vast.ai/) - Marketplace of rented GPUs, often the cheapest.
+1. [Paperspace (paid)](https://www.paperspace.com/) - DigitalOcean. GPU machines and notebooks.
+1. [Lambda (paid)](https://lambda.com/) - GPU cloud for training.
+1. [Together AI (paid)](https://www.together.ai/) - Hosted open models and GPU clusters.
