@@ -37,9 +37,9 @@ Every line is `[Name (tags)](url) - short note`. Tags: **open** = open source, *
 1. [Connected Papers (freemium)](https://www.connectedpapers.com/) - Visual graph of related papers.
 
 # References Manager
-1. [Zotero](https://www.zotero.org/)
-1. [Mendeley](https://www.mendeley.com/)
-1. [JabRef](https://www.jabref.org/)
+1. [Zotero (open)](https://www.zotero.org/) - Free, open source, huge plug-in ecosystem.
+1. [JabRef (open)](https://www.jabref.org/) - BibTeX-native; good with LaTeX.
+1. [Mendeley (freemium)](https://www.mendeley.com/) - Elsevier. Free tier with limited storage.
 
 # Read, Summarize & Relate
 1. [SCISPACE](https://www.scispace.net/)
