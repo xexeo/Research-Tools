@@ -134,3 +134,15 @@ Every line is `[Name (tags)](url) - short note`. Tags: **open** = open source, *
 1. [Lovable (freemium)](https://lovable.dev/) - Web apps from a prompt.
 1. [v0 (freemium)](https://v0.app/) - Vercel. Interfaces from a prompt.
 1. [Bolt (freemium)](https://bolt.new/) - Full-stack apps in the browser from a prompt.
+
+# Run code online
+1. [Google Colab (freemium)](https://colab.research.google.com/) - Jupyter notebooks in the browser, free CPU and limited GPU/TPU.
+1. [Kaggle Notebooks (free)](https://www.kaggle.com/code) - Free notebooks with weekly GPU quota and public datasets.
+1. [Amazon SageMaker Studio Lab (free)](https://studiolab.sagemaker.aws/) - Free notebooks with CPU and GPU sessions; no AWS account needed.
+1. [Binder (open, free)](https://mybinder.org/) - Turn a Git repository into a runnable Jupyter environment.
+1. [JupyterLite (open)](https://jupyterlite.github.io/demo/) - Jupyter running entirely in your browser.
+1. [GitHub Codespaces (freemium)](https://github.com/features/codespaces) - Full development environment in the cloud.
+1. [Deepnote (freemium)](https://deepnote.com/) - Collaborative notebooks.
+1. [SageMathCell (open, free)](https://sagecell.sagemath.org/) - Run Sage, Python and R snippets without installing.
+1. [OnlineGDB (free)](https://www.onlinegdb.com/) - Compile and run many languages in the browser.
+1. [Try It Online (open)](https://tio.run/) - Run code in hundreds of languages, including Perl and Prolog.
