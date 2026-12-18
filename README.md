@@ -42,10 +42,8 @@ Every line is `[Name (tags)](url) - short note`. Tags: **open** = open source, *
 1. [Mendeley (freemium)](https://www.mendeley.com/) - Elsevier. Free tier with limited storage.
 
 # Read, Summarize & Relate
-1. [SCISPACE](https://www.scispace.net/)
-1. [Explainpaper](https://www.explainpaper.com/)
-1. [JotBot](https://jotbot.ai/)
-1. [Chat GPT (GPT4)](https://openai.com/gpt4)
+1. [SciSpace (freemium)](https://scispace.com/) - Chat with a paper and explain passages.
+1. [Explainpaper (freemium)](https://www.explainpaper.com/) - Highlight a passage and ask for an explanation.
 
 # Discurse analysis
 1. [MAXQDA (pay)](https://www.maxqda.com/)
