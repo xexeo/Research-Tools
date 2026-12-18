@@ -20,11 +20,14 @@ Every line is `[Name (tags)](url) - short note`. Tags: **open** = open source, *
 1. [Consensus (freemium)](https://consensus.app/) - Answers a yes/no question from the research literature.
 
 # Search
-1. [Scopus (Elsevier)](https://www.scopus.com)
-1. [Scielo (mostly Latin America)](https://scielo.org)
-1. [ACM Digital Library](https://dl.acm.org/)
-1. [IEEE XPlore](https://ieeexplore.ieee.org/)
-1. [Portal Periódicos CAPES](https://www.periodicos.capes.gov.br/)
+1. [Google Scholar (free)](https://scholar.google.com/) - Widest coverage, little control.
+1. [Semantic Scholar (free)](https://www.semanticscholar.org/) - AI-assisted search and citation graph.
+1. [OpenAlex (open)](https://openalex.org/) - Open catalogue of the global research system, with an API.
+1. [Scopus (paid)](https://www.scopus.com/) - Elsevier. Needs institutional access.
+1. [SciELO (open)](https://www.scielo.org/) - Open access, mostly Latin America.
+1. [ACM Digital Library (paid)](https://dl.acm.org/) - Computing literature.
+1. [IEEE Xplore (paid)](https://ieeexplore.ieee.org/) - Engineering and computing literature.
+1. [Portal de Periódicos CAPES (BR, free)](https://www.periodicos.capes.gov.br/) - Access to paid journals through Brazilian institutions.
 
 # Select
 1. [VosViewer](https://www.vosviewer.com/)
