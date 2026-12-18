@@ -30,10 +30,11 @@ Every line is `[Name (tags)](url) - short note`. Tags: **open** = open source, *
 1. [Portal de Periódicos CAPES (BR, free)](https://www.periodicos.capes.gov.br/) - Access to paid journals through Brazilian institutions.
 
 # Select
-1. [VosViewer](https://www.vosviewer.com/)
-1. [Litmaps](https://www.litmaps.com/)
-1. [Inciteful](https://www.inciteful.xyz/)
-1. [Connected Papers](https://www.connectedpapers.com/)
+1. [Parsifal (freemium)](https://parsif.al/) - Plan, screen and extract data in systematic literature reviews.
+1. [VOSviewer (free)](https://www.vosviewer.com/) - Bibliometric maps.
+1. [Litmaps (freemium)](https://www.litmaps.com/) - Citation maps and alerts.
+1. [Inciteful (free)](https://incitefulmed.com/academic/) - Citation network from seed papers.
+1. [Connected Papers (freemium)](https://www.connectedpapers.com/) - Visual graph of related papers.
 
 # References Manager
 1. [Zotero](https://www.zotero.org/)
