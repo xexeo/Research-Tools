@@ -73,8 +73,7 @@ Every line is `[Name (tags)](url) - short note`. Tags: **open** = open source, *
 1. [LanguageTool (open, freemium)](https://languagetool.org/) - Open-source grammar checker with many languages, including Portuguese.
 
 # Similarity
-
-1. [Turnitin](https://www.turnitin.com/)
+1. [Turnitin (paid)](https://www.turnitin.com/) - Institutional plagiarism checking.
 
 # Presentation
 1. [MagicSlides](https://www.magicslides.com/)
