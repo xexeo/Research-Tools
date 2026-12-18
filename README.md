@@ -159,3 +159,14 @@ Every line is `[Name (tags)](url) - short note`. Tags: **open** = open source, *
 1. [Paperspace (paid)](https://www.paperspace.com/) - DigitalOcean. GPU machines and notebooks.
 1. [Lambda (paid)](https://lambda.com/) - GPU cloud for training.
 1. [Together AI (paid)](https://www.together.ai/) - Hosted open models and GPU clusters.
+
+# Simulation & modelling
+1. [Vensim (freemium)](https://vensim.com/) - System dynamics; free Personal Learning Edition.
+1. [Stella (paid)](https://www.iseesystems.com/store/products/stella-professional.aspx) - isee systems. System dynamics.
+1. [Insight Maker (free)](https://insightmaker.com/) - System dynamics and agent-based modelling in the browser.
+1. [Machinations (freemium)](https://machinations.io/) - Game economy and mechanics diagrams with simulation.
+1. [AnyLogic (freemium)](https://www.anylogic.com/) - Discrete-event, agent-based and system dynamics; free learning edition.
+1. [NetLogo (open)](https://www.netlogo.org/) - Agent-based modelling for teaching and research.
+1. [GAMA (open)](https://gama-platform.org/) - Agent-based, spatially explicit simulation.
+1. [OpenModelica (open)](https://openmodelica.org/) - Modelica environment for physical systems.
+1. [Simulink (paid)](https://www.mathworks.com/products/simulink.html) - MathWorks. Block-diagram simulation.
