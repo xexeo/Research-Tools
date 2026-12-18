@@ -3,6 +3,17 @@ List of tools for research, by a Computer Science researcher.
 
 Every line is `[Name (tags)](url) - short note`. Tags: **open** = open source, **free** = free to use but closed source, **freemium** = free tier plus paid plans, **paid** = licence or subscription, **BR** = Brazilian. The web page is generated from this file.
 
+# AI assistants
+1. [ChatGPT (freemium)](https://chatgpt.com/) - OpenAI. General assistant with web search and file analysis.
+1. [Claude (freemium)](https://claude.ai/) - Anthropic. Strong on long documents and writing.
+1. [Gemini (freemium)](https://gemini.google.com/) - Google. Integrated with Docs, Drive and Scholar-style search.
+1. [Microsoft Copilot (freemium)](https://copilot.microsoft.com/) - Microsoft. Free with a Microsoft account.
+1. [Le Chat (freemium)](https://chat.mistral.ai/) - Mistral AI, Europe. Some of its models are open weights.
+1. [DeepSeek (open, free)](https://chat.deepseek.com/) - Open-weights models with a free chat.
+1. [Maritaca - Sabiá (BR, freemium)](https://chat.maritaca.ai/) - Brazilian LLM tuned for Portuguese and Brazilian data; API only, no downloadable weights.
+1. [Tucano / Polygl0t (BR, open)](https://huggingface.co/Polygl0t) - Open Portuguese language models (0.5B to 3.7B) with open data and recipes, Apache 2.0.
+1. [Tucano source code (BR, open)](https://github.com/Nkluge-correa/Tucano) - Archived original project; development continues at Polygl0t.
+
 # Warmup
 
 1. [Perplexity](https://www.perplexity.ai/)
