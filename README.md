@@ -1,12 +1,7 @@
 # Research-Tools
-List of Tools for Research (by a Computer Science Researcher)
+List of tools for research, by a Computer Science researcher.
 
-## Generic Tools
-
-1. [ChatGPT (OpenAI)](https://openai.com/chatgpt)
-2. [Gemini (Google)](https://research.google/gemini)
-3. [Copilot (Microsoft)](https://github.com/features/copilot)
-4. [Bing+GPT (Microsoft)](https://www.bing.com/gpt)
+Every line is `[Name (tags)](url) - short note`. Tags: **open** = open source, **free** = free to use but closed source, **freemium** = free tier plus paid plans, **paid** = licence or subscription, **BR** = Brazilian. The web page is generated from this file.
 
 # Warmup
 
