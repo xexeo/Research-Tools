@@ -15,9 +15,9 @@ Every line is `[Name (tags)](url) - short note`. Tags: **open** = open source, *
 1. [Tucano source code (BR, open)](https://github.com/Nkluge-correa/Tucano) - Archived original project; development continues at Polygl0t.
 
 # Warmup
-
-1. [Perplexity](https://www.perplexity.ai/)
-2. [Heuristica](https://heuristica.com.br/)
+1. [Perplexity (freemium)](https://www.perplexity.ai/) - Answers with citations; good first look at a topic.
+1. [Elicit (freemium)](https://elicit.com/) - Finds papers and extracts findings into a table.
+1. [Consensus (freemium)](https://consensus.app/) - Answers a yes/no question from the research literature.
 
 # Search
 1. [Scopus (Elsevier)](https://www.scopus.com)
