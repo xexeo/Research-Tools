@@ -101,6 +101,15 @@ h2 { font-size: clamp(1.45rem, 2.6vw, 1.9rem); color: var(--ink-dark); font-weig
 .tool-link:hover .tool-go { opacity: 1; }
 .chip { font-size: 0.7rem; font-weight: 800; letter-spacing: 0.04em; text-transform: uppercase; padding: 2px 8px; border-radius: 999px; }
 .chip-paid { background: #FEF3C7; color: #92400E; border: 1px solid #FCD34D; }
+.chip-open { background: #DCFCE7; color: #166534; border: 1px solid #86EFAC; }
+.chip-free { background: #DBEAFE; color: #1E40AF; border: 1px solid #93C5FD; }
+.chip-freemium { background: #F1F5F9; color: #475569; border: 1px solid #CBD5E1; }
+.chip-br { background: #FEF9C3; color: #854D0E; border: 1px solid #FDE047; }
+.tool-link .chip { flex: 0 0 auto; }
+.tagbar { display: flex; gap: 8px; flex-wrap: wrap; margin: 14px 0 4px; }
+.tagbar button { font: inherit; font-size: 0.86rem; font-weight: 700; padding: 6px 14px; border-radius: 999px; border: 1px solid var(--border); background: var(--white); color: var(--ink); cursor: pointer; }
+.tagbar button:hover { border-color: var(--accent); }
+.tagbar button[aria-pressed="true"] { background: var(--ink); color: #FFF; border-color: var(--ink); }
 .empty { text-align: center; color: var(--soft); padding: 40px 0; }
 .note { padding: 28px 0; color: var(--soft); font-size: 0.94rem; text-align: center; }
 
