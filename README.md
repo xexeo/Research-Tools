@@ -111,3 +111,15 @@ Every line is `[Name (tags)](url) - short note`. Tags: **open** = open source, *
 1. [SymPy (open)](https://www.sympy.org/) - Symbolic mathematics library for Python.
 1. [GeoGebra (free)](https://www.geogebra.org/) - Geometry, algebra and calculus.
 1. [Desmos (free)](https://www.desmos.com/) - Graphing calculator.
+
+# Programming languages
+1. [Python (open)](https://www.python.org/) - General language; the default for data work.
+1. [Jupyter (open)](https://jupyter.org/) - Notebooks for Python, R, Julia and more.
+1. [Anaconda (freemium)](https://www.anaconda.com/) - Python and R distribution with package manager.
+1. [R (open)](https://www.r-project.org/) - Statistics and graphics.
+1. [RStudio / Posit (open, freemium)](https://posit.co/download/rstudio-desktop/) - IDE for R and Python.
+1. [Julia (open)](https://julialang.org/) - Fast numerical computing.
+1. [Strawberry Perl (open)](https://strawberryperl.com/) - Perl for Windows, with a compiler and common modules.
+1. [Perl (open)](https://www.perl.org/) - Text processing and scripting.
+1. [SWI-Prolog (open)](https://www.swi-prolog.org/) - Prolog with a large library and good tooling.
+1. [GNU Prolog (open)](https://www.gnu.org/software/gprolog) - Compiler to native code.
