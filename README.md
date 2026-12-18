@@ -170,3 +170,15 @@ Every line is `[Name (tags)](url) - short note`. Tags: **open** = open source, *
 1. [GAMA (open)](https://gama-platform.org/) - Agent-based, spatially explicit simulation.
 1. [OpenModelica (open)](https://openmodelica.org/) - Modelica environment for physical systems.
 1. [Simulink (paid)](https://www.mathworks.com/products/simulink.html) - MathWorks. Block-diagram simulation.
+
+# Process modelling (BPMN)
+1. [bpmn.io (open)](https://bpmn.io/) - Open source toolkit with an in-browser modeler.
+1. [bpmn.io demo (open)](https://demo.bpmn.io/) - Model BPMN in the browser with no install.
+1. [Camunda Modeler (open)](https://camunda.com/platform/modeler/) - Desktop BPMN and DMN editor.
+1. [diagrams.net / draw.io (open)](https://www.drawio.com/) - Generic diagramming with BPMN shapes.
+1. [Bizagi Modeler (free)](https://www.bizagi.com/en/platform/modeler) - Free desktop modeler; collaboration features are paid.
+1. [Flowable (open)](https://www.flowable.com/) - Open source BPMN engine and modeler.
+1. [bpmnx (open)](https://github.com/xexeo/bpmnx) - LaTeX/TikZ package for BPMN 2.0 diagrams.
+1. [Signavio (paid)](https://www.signavio.com/) - SAP. Enterprise process modelling.
+1. [Trisotech (paid)](https://www.trisotech.com/) - Enterprise modelling suite.
+1. [BPMN specification (free)](https://www.bpmn.org/) - Notation reference.
