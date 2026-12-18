@@ -45,9 +45,19 @@ Every line is `[Name (tags)](url) - short note`. Tags: **open** = open source, *
 1. [SciSpace (freemium)](https://scispace.com/) - Chat with a paper and explain passages.
 1. [Explainpaper (freemium)](https://www.explainpaper.com/) - Highlight a passage and ask for an explanation.
 
-# Discurse analysis
-1. [MAXQDA (pay)](https://www.maxqda.com/)
-1. [Atlas.ti (pay)](https://atlasti.com/)
+# Discourse analysis
+1. [MAXQDA (paid)](https://www.maxqda.com/) - Mixed methods, strong documentation.
+1. [ATLAS.ti (paid)](https://atlasti.com/) - Qualitative coding, network views.
+1. [NVivo (paid)](https://lumivero.com/products/nvivo/) - Lumivero. Long-standing standard.
+1. [Dedoose (paid)](https://www.dedoose.com/) - Web-based, subscription per month.
+1. [QDA Miner Lite (free)](https://provalisresearch.com/products/qualitative-data-analysis-software/freeware/) - Closed-source freeware with limits.
+1. [Taguette (open)](https://www.taguette.org/) - Highlight and tag text; simplest open option.
+1. [QualCoder (open)](https://qualcoder.org/) - Text, image, audio and video; opens REFI-QDA projects.
+1. [LibreQDA (open)](https://www.libreqda.org/) - Open source, web-based, Spanish-speaking community.
+1. [CATMA (open)](https://app.catma.de/) - Browser annotation and analysis of texts, from digital humanities.
+1. [IRAMUTEQ (BR, free)](http://www.iramuteq.org/) - R-based lexical analysis, widely used in Brazilian research.
+1. [Voyant Tools (open)](https://voyant-tools.org/) - Web text-mining: frequencies, contexts, trends.
+1. [AntConc (free)](https://www.laurenceanthony.net/software/antconc/) - Corpus concordancer.
 
 # Writing
 1. [Paperpal](https://www.paperpal.com/)
