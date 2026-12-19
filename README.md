@@ -55,7 +55,7 @@ Every line is `[Name (tags)](url) - short note`. Tags: **open** = open source, *
 1. [QualCoder (open)](https://qualcoder.org/) - Text, image, audio and video; opens REFI-QDA projects.
 1. [LibreQDA (open)](https://www.libreqda.org/) - Open source, web-based, Spanish-speaking community.
 1. [CATMA (open)](https://app.catma.de/) - Browser annotation and analysis of texts, from digital humanities.
-1. [IRAMUTEQ (BR, free)](http://www.iramuteq.org/) - R-based lexical analysis, widely used in Brazilian research.
+1. [IRAMUTEQ (open)](http://iramuteq.org/) - R-based lexical and similarity analysis (GPL v2, made in France); very popular in Brazilian research.
 1. [Voyant Tools (open)](https://voyant-tools.org/) - Web text-mining: frequencies, contexts, trends.
 1. [AntConc (free)](https://www.laurenceanthony.net/software/antconc/) - Corpus concordancer.
 
@@ -122,7 +122,7 @@ Every line is `[Name (tags)](url) - short note`. Tags: **open** = open source, *
 1. [Strawberry Perl (open)](https://strawberryperl.com/) - Perl for Windows, with a compiler and common modules.
 1. [Perl (open)](https://www.perl.org/) - Text processing and scripting.
 1. [SWI-Prolog (open)](https://www.swi-prolog.org/) - Prolog with a large library and good tooling.
-1. [GNU Prolog (open)](https://www.gnu.org/software/gprolog) - Compiler to native code.
+1. [GNU Prolog (open)](http://www.gprolog.org/) - Compiler to native code.
 
 # AI that writes programs
 1. [Claude Code (paid)](https://claude.com/product/claude-code) - Anthropic. Coding agent for the terminal and IDE; reads, edits and runs a whole project.
@@ -181,7 +181,7 @@ Every line is `[Name (tags)](url) - short note`. Tags: **open** = open source, *
 1. [bpmnx (open)](https://github.com/xexeo/bpmnx) - LaTeX/TikZ package for BPMN 2.0 diagrams.
 1. [Signavio (paid)](https://www.signavio.com/) - SAP. Enterprise process modelling.
 1. [Trisotech (paid)](https://www.trisotech.com/) - Enterprise modelling suite.
-1. [BPMN specification (free)](https://www.bpmn.org/) - Notation reference.
+1. [BPMN 2.0 specification (free)](https://www.omg.org/spec/BPMN) - The OMG standard; bpmn.org has the notation poster and news.
 
 # Games & catalogues
 1. [BoardGameGeek (free)](https://boardgamegeek.com/) - Board game catalogue with ratings, forums and an XML API.
